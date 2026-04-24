@@ -44,3 +44,7 @@ textarea,
 select {
   font: inherit;
 }
+
+#model-label {
+  padding-right: 5%;
+}

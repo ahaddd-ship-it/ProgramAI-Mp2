@@ -347,18 +347,18 @@ export default function App() {
     <div className="app-shell">
       <aside className="left-rail">
         <div>
-          <p className="brand-kicker">Offline AI Studio</p>
           <h1 className="brand-title">
             <Bot size={18} />
             Program AI
           </h1>
+          <p className="brand-kicker">Offline AI Studio</p>
           <p className="brand-copy">
             Local-first coding assistant powered by Ollama.
           </p>
         </div>
 
         <div className="control-group">
-          <label htmlFor="model">Model</label>
+          <label id="model-label" htmlFor="model">Model</label>
           <select
             id="model"
             value={selectedModel}
@@ -444,7 +444,7 @@ export default function App() {
             rows={4}
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Ask DeepSeek to write or debug code..."
+            placeholder="Ask Program AI to write or debug code..."
             onKeyDown={(e) => {
               if (e.key === "Enter" && !e.shiftKey) {
                 e.preventDefault();
